@@ -11,6 +11,4 @@ Key Features:
 
 Use HandballEntryKey to ensure the safety, convenience, and efficiency of your handball court. Download now to experience and embark on a new era of intelligent management!
 
-Please adjust the content based on the actual features of the app.
-
 # **Email:[DSDG2BN6THF@icloud.com](mailto:DSDG2BN6THF@icloud.com)**
